@@ -205,3 +205,58 @@
  #s15 .cards h3{font-size:11px;margin:8px 0}
  #s15 .bottom-note{font-size:13px}
 }
+
+
+/* OVERRIDE v3 — presentation-size typography (strong overrides) */
+.slide{padding-left:7vw!important;padding-right:7vw!important}
+.slide h2{font-size:clamp(56px,7vw,96px)!important;line-height:1.08!important;margin-bottom:34px!important}
+.slide .eyebrow{font-size:14px!important;letter-spacing:3px!important;margin-bottom:28px!important}
+.slide .prose,.slide .big{font-size:21px!important;line-height:1.9!important;max-width:1000px}
+.slide .timeline p,.slide .cards p,.slide .structure p,.slide .art-list p,.slide .symbols p{font-size:18px!important;line-height:1.9!important}
+.slide .timeline h3,.slide .art-list h3,.slide .symbols h3{font-size:26px!important}
+.slide .cards h3,.slide .structure h3{font-size:14px!important}
+.slide .bottom-note{font-size:19px!important;line-height:1.9!important;max-width:none!important}
+.slide .reading p{font-size:20px!important;line-height:1.9!important}
+.slide .reading>div:last-child p{font-size:18px!important}
+.slide .analysis-grid .prose{font-size:18px!important;line-height:1.9!important}
+.slide .insight p{font-size:17px!important}
+.slide .verse p{font-size:clamp(26px,3vw,38px)!important}
+.slide .verse small{font-size:17px!important}
+.slide .mind-grid b{font-size:14px!important}
+.slide .mind-grid p{font-size:16px!important;line-height:1.8!important}
+
+/* The slide mentioned: fill the canvas and make both content blocks prominent */
+#s15{justify-content:center!important;align-items:stretch!important}
+#s15 h2{font-size:clamp(58px,7.5vw,100px)!important;max-width:none!important;width:100%!important}
+#s15 .cards{display:grid!important;grid-template-columns:1fr 1fr!important;width:100%!important;max-width:none!important;gap:3vw!important}
+#s15 .cards article{min-height:300px!important;padding:clamp(34px,4vw,64px)!important;display:flex!important;flex-direction:column!important;justify-content:center!important}
+#s15 .han{font-size:76px!important}
+#s15 .cards h3{font-size:17px!important;margin:18px 0!important}
+#s15 .cards p{font-size:clamp(20px,2vw,27px)!important;line-height:1.9!important}
+#s15 .bottom-note{font-size:21px!important;margin-top:32px!important;width:100%!important}
+
+@media(max-width:850px){
+ .slide{padding:88px 5vw 82px!important}
+ .slide h2{font-size:clamp(46px,7vw,68px)!important}
+ .slide .prose,.slide .big{font-size:18px!important}
+ #s15 .cards article{min-height:250px!important;padding:28px!important}
+ #s15 .cards p{font-size:19px!important}
+}
+@media(max-width:600px){
+ .slide{padding:76px 20px 78px!important}
+ .slide h2{font-size:44px!important;line-height:1.13!important}
+ .slide .eyebrow{font-size:11px!important}
+ .slide .prose,.slide .big{font-size:16px!important;line-height:1.8!important}
+ .slide .timeline p,.slide .cards p,.slide .structure p,.slide .art-list p,.slide .symbols p{font-size:15px!important}
+ .slide .reading p,.slide .reading>div:last-child p{font-size:15px!important}
+ .slide .analysis-grid .prose{font-size:15px!important}
+ .slide .mind-grid p{font-size:13px!important}
+ #s15{justify-content:flex-start!important}
+ #s15 h2{font-size:48px!important}
+ #s15 .cards{grid-template-columns:1fr!important;gap:14px!important}
+ #s15 .cards article{min-height:0!important;padding:24px!important}
+ #s15 .han{font-size:48px!important}
+ #s15 .cards h3{font-size:13px!important;margin:8px 0!important}
+ #s15 .cards p{font-size:16px!important;line-height:1.85!important}
+ #s15 .bottom-note{font-size:15px!important;margin-top:18px!important}
+}

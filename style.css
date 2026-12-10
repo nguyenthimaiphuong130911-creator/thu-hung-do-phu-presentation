@@ -154,3 +154,54 @@
  .mind-grid b{font-size:9px}
  .mind-grid p{font-size:10px;line-height:1.75}
 }
+
+
+/* Readability pass v2: visibly larger slide content and balanced full-width cards */
+.slide h2{font-size:clamp(48px,6.4vw,84px);line-height:1.1}
+.eyebrow{font-size:12px}
+.prose,.big{font-size:18px;line-height:1.95}
+.timeline p,.cards p,.structure p,.art-list p,.symbols p{font-size:15px;line-height:1.95}
+.timeline h3,.art-list h3,.symbols h3{font-size:23px}
+.cards h3,.structure h3,.mind-grid b{font-size:12px}
+.bottom-note{font-size:16px;line-height:1.9}
+.reading p{font-size:18px;line-height:2}
+.reading>div:last-child p{font-size:16px;line-height:2}
+.analysis-grid .prose{font-size:16px;line-height:2}
+.insight p{font-size:15px;line-height:1.9}
+.verse p{font-size:clamp(24px,2.8vw,34px)}
+.verse small{font-size:16px}
+.mind-grid p{font-size:14px;line-height:1.9}
+
+/* Slide 15: use the full available width instead of leaving an empty right side */
+#s15{align-items:stretch}
+#s15 h2{max-width:none;font-size:clamp(52px,6.8vw,88px)}
+#s15 .cards{width:100%;max-width:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+#s15 .cards article{min-height:260px;padding:clamp(30px,4vw,52px);display:flex;flex-direction:column;justify-content:center}
+#s15 .han{font-size:64px}
+#s15 .cards h3{font-size:14px;margin:15px 0}
+#s15 .cards p{font-size:clamp(17px,1.55vw,21px);line-height:2.05}
+#s15 .bottom-note{max-width:none;width:100%;font-size:17px;margin-top:28px}
+
+@media(max-width:850px){
+ .slide h2{font-size:clamp(42px,6.2vw,66px)}
+ .prose,.big{font-size:16px}
+ #s15 .cards{gap:18px}
+ #s15 .cards article{padding:26px;min-height:230px}
+ #s15 .cards p{font-size:16px}
+}
+@media(max-width:600px){
+ .slide h2{font-size:40px}
+ .prose,.big{font-size:14px;line-height:1.85}
+ .timeline p,.cards p,.structure p,.art-list p,.symbols p{font-size:13px}
+ .reading p{font-size:14px}
+ .reading>div:last-child p{font-size:13px}
+ .analysis-grid .prose{font-size:13px}
+ .insight p{font-size:12px}
+ .mind-grid p{font-size:11px}
+ #s15 .cards{grid-template-columns:1fr;gap:12px}
+ #s15 .cards article{min-height:0;padding:22px}
+ #s15 .cards p{font-size:14px;line-height:1.9}
+ #s15 .han{font-size:42px}
+ #s15 .cards h3{font-size:11px;margin:8px 0}
+ #s15 .bottom-note{font-size:13px}
+}
